@@ -1,0 +1,14 @@
+{
+  "name": "vize-vite-vapor-ssr-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "devDependencies": {
+    "@vizejs/vite-plugin": "0.831.0",
+    "happy-dom": "21.0.4",
+    "vite": "8.4.1",
+    "vue": "3.6.0-rc.17"
+  }
+}
