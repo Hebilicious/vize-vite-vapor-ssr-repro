@@ -47,4 +47,4 @@ With `vapor: mergedOptions?.vapor ?? false`, the server HTML starts with
 
 ## Links
 
-- Fix: https://github.com/Hebilicious/vize/pull/PR_PLACEHOLDER
+- Fix: https://github.com/Hebilicious/vize/pull/22 (issue: https://github.com/Hebilicious/vize/issues/21)
